@@ -1,0 +1,17 @@
+<idea-plugin>
+    <id>study.timer.plugin</id>
+    <name>Study Timer</name>
+    <vendor>You</vendor>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow
+                id="Study Dashboard"
+                anchor="right"
+                factoryClass="com.example.study.StudyToolWindowFactory"/>
+        <notificationGroup id="Study Timer" displayType="BALLOON"/>
+        <postStartupActivity implementation="com.example.study.StudyStartupActivity"/>
+        <projectService serviceImplementation="com.example.study.StudyTrackerService"/>
+    </extensions>
+</idea-plugin>
